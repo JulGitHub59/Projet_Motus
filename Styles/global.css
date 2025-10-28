@@ -1,0 +1,74 @@
+:root{
+    --primary-color : #110B11;
+    --secondary-color: #B7990D;
+    --tertiary-color: #F2F4CB;
+    --success-color: rgba(121, 0, 0, 0.921);
+    --warning-color:  darkgoldenrod;
+    --info-color: grey;
+    --typography : 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(to bottom,rgb(106, 106, 255),rgb(67, 67, 255) );
+    gap: 20px;
+}
+#popups{
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+    position: fixed;
+    top: 0;
+    margin-top: 5px;
+}
+
+#popups > button{
+    padding: 10px;
+    font-size: 1rem;
+    background-color: var(--info-color);
+    color: white;
+    border: none;
+    border-radius: 25px;
+}
+
+#popups > button:hover{
+    cursor: pointer;
+    scale: 1.1;
+}
+
+#logo{
+    display: flex;
+    border: 2px solid var(--secondary-color);
+    border-radius: 25px;
+    padding: 10px;
+    align-items: center;
+    box-shadow: 5px 5px 10px  black ;
+}
+
+/* le symbole > vient me chercher les enfants directs du parent */
+#logo > span{
+    font-family: var(--typography);
+    font-size: 5rem;
+}
+
+#logo > span:hover{
+    translate: 0px -10px;
+    scale: 1.1;
+    cursor: pointer;
+}
+
+
+#circle-title{
+    background-color: var(--warning-color);
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+}   
+

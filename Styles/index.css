@@ -1,0 +1,85 @@
+
+
+#rules{
+    width: 40%;
+    font-family: var(--typography);
+    font-size: 1.5rem;
+}
+
+
+#red-bullet::marker{
+    color: var(--success-color);
+}
+
+#orange-bullet::marker{
+    color: var(--warning-color);
+}
+
+#grey-bullet::marker{
+    color: var(--info-color);
+}
+#colors{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.red, .orange, .grey{
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.red{
+    background-color: var(--success-color);
+}
+
+.orange{
+    background-color: var(--warning-color);
+}
+
+.grey{
+    background-color: var(--info-color);
+}
+
+#play{
+    font-size: 3rem;
+    padding: 1rem;
+    border-radius: 30px;
+    background-color: var(--tertiary-color);
+    border: none;
+    transition: all 0.3s;
+}
+
+
+
+
+#play:hover{
+    scale: 1.1;
+    cursor: pointer;
+}
+
+#modal-rules{
+    display: none;
+    background-color: var(--tertiary-color);
+    padding: 30px;
+    border-radius: 20px;
+    position: absolute;
+    top: 35%;
+    left: 30%;
+    width: 40%;
+}
+
+#close-button{
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-right: 5px;
+    margin-top: 5px;
+    font-size: 1rem;
+    background: none;
+    border: none;
+}
+
+#close-button:hover{
+    cursor: pointer;
+    scale: 1.1;
+}

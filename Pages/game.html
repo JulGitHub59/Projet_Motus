@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="../Styles/global.css">
+    <link rel="stylesheet" href="../Styles/game.css">
+</head>
+
+<body>
+    <div id="popups">
+        <button id="rules-button">Règles</button>
+        <button>?</button>
+    </div>
+    <div id="logo">
+        <span>M</span>
+        <span id="circle-title"></span>
+        <span>T</span>
+        <span>U</span>
+        <span>S</span>
+    </div>
+    <div id="stats">
+        <div>Partie gagné : <span id="wons-game">0</span></div>
+        <div>Partie joué : <span id="play-game">0</span></div>
+        <div>Nombre d'essaie : <span id="try-count">0</span></div>
+        <div>Moyenne des essaies <span id="average-try">0</span></div>
+        <button id="resetStat">Reset Stats</button>
+    </div>
+    <table id="grid">
+
+    </table>
+    <div id="keyboard"></div>
+    <script src="../Scripts/game.js"></script>
+</body>
+
+</html>

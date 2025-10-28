@@ -1,0 +1,68 @@
+table{
+    background-color: var(--primary-color);
+    color: white;
+    border-collapse: collapse;
+}
+
+td{
+    height: 4rem;
+    width: 4rem;
+    text-align: center;
+}
+
+tr, td{
+    border: 1px solid white;
+}
+
+.active{
+    background-color: var(--info-color);
+}
+
+.goodLetter{
+    background-color: var(--success-color);
+}
+
+.badLetter{
+    background-color: var(--warning-color);
+}
+
+#resetStat{
+    padding: 10px;
+    background-color: var(--secondary-color);
+    border: none;
+    margin-top : 10px;
+    border-radius: 20px;
+}
+#keyboard{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.letters-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 3px;
+}
+
+.letter{
+    flex-grow: 1;
+    padding: 5px;
+    border-radius: 20px;
+    border: none;
+    font-size: 1.5rem;
+}
+
+.letter:hover{
+    scale: 1.1;
+    cursor: pointer;
+}
+
+#backspace {
+    flex-grow: 2;
+}
+.notExist{
+    background-color: var(--info-color);
+}
